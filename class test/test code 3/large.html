@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Second Largest Number</title>
+</head>
+<body>
+    <h2>Find the Second Largest Number</h2>
+    <p>Input: [10, 5, 8, 20, 15]</p>
+    <button onclick="findSecondLargest()">Find</button>
+    <p id="result"></p>
+
+    <script>
+        function findSecondLargest() {
+            let arr = [10, 5, 8, 20, 15];
+
+           
+            let uniqueSorted = [...new Set(arr)].sort((a, b) => b - a);
+
+            let secondLargest = uniqueSorted[1];
+
+            document.getElementById("result").innerText = "Second Largest Number: " + secondLargest;
+        }
+    </script>
+</body>
+</html>

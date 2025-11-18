@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Remove Duplicates from Array</title>
+</head>
+<body>
+    <h2>Remove Duplicates from an Array</h2>
+    <p>Input: [1, 2, 3, 2, 4, 1]</p>
+    <button onclick="removeDuplicates()">Remove Duplicates</button>
+    <p id="result"></p>
+
+    <script>
+        function removeDuplicates() {
+            let arr = [1, 2, 3, 2, 4, 1];
+            
+           
+            let uniqueArr = [...new Set(arr)];
+
+            document.getElementById("result").innerText = "Output: [" + uniqueArr.join(", ") + "]";
+        }
+    </script>
+</body>
+</html>

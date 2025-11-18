@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sort Words Alphabetically</title>
+</head>
+<body>
+    <h2>Sort Words Alphabetically</h2>
+    <input type="text" id="inputSentence" placeholder="Enter a sentence">
+    <button onclick="sortWords()">Sort</button>
+    <p id="result"></p>
+
+    <script>
+        function sortWords() {
+            let sentence = document.getElementById("inputSentence").value;
+
+         
+            let words = sentence.split(" ");
+
+           
+            words.sort((a, b) => a.localeCompare(b));
+
+            
+            let sortedSentence = words.join(" ");
+
+            document.getElementById("result").innerText = "Sorted: " + sortedSentence;
+        }
+    </script>
+</body>
+</html>
